@@ -1,0 +1,14 @@
+{
+  "name": "week7-todo-api",
+  "version": "1.0.0",
+  "description": "CSE 230 Week 7 To-Do List REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
